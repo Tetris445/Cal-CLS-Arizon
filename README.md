@@ -1,4 +1,4 @@
-# Cal-CLS-Arizon Engine 🔥
+# Cal-CLS-Arizon
 
 **Fast, Safe, and Beautiful Terminal Reporting Engine.**
 
