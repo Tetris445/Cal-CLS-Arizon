@@ -1,0 +1,39 @@
+#inbiblions <color>
+#defedor <math_adv>
+
+#define <<btn>>
+╭──────────────╮
+│  $1          │
+╰──────────────╯
+<</define>>
+
+#define <<alert>>
+⚠ ВНИМАНИЕ: $1
+Статус: $2
+<</define>>
+
+#define <<stat>>
+[$1]: = $2
+<</define>>
+
+<<text cls="#color {<cyan bold}>">>
+    СИСТЕМНАЯ ПАНЕЛЬ v13
+    
+    <<btn>>Настройки системы<</btn>>
+    <<btn>>Мониторинг сети<</btn>>
+    
+    ━━━━━━━━━━━━━━━━━━━━━━━
+    
+    $cpu = 75
+    $mem = 60
+    $disk = 90
+    
+    <<stat>>CPU Load, $cpu%<</stat>>
+    <<stat>>Memory, $mem%<</stat>>
+    <<stat>>Disk Usage, $disk%<</stat>>
+    
+    ━━━━━━━━━━━━━━━━━━━━━━━
+    
+    Проверка порогов:
+    <<alert>>Высокая нагрузка диска, if($disk > 80){"КРИТИЧЕСКИЙ"}else{"НОРМА"}<</alert>>
+<</text>>

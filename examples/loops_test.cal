@@ -1,0 +1,18 @@
+#inbiblions <color>
+#defedor <math_adv>
+
+<<text cls="#color {<cyan bold}>">>
+    ТЕСТ ARIZON V11 PURE
+    
+    Обычная математика работает:
+    = 10 + 5 * 2
+    
+    Переменные работают:
+    $x = 100
+    Корень из x: = sqrt($x)
+<</text>>
+
+<<table cls="#header {<green bold}>">>
+    i | i^2 | i^3
+    = 5 | $i | $i^2 | $i^3
+<</table>>

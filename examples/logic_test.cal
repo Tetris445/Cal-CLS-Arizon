@@ -1,0 +1,28 @@
+#inbiblions <color>
+#defedor <math_adv>
+
+<<text cls="#color {<cyan bold}>">>
+    ТЕСТ ЛОГИКИ ARIZON V9
+    
+    $score = 85
+    
+    Проверка условий:
+    Оценка: = if ($score >= 90) { "Отлично" } else if ($score >= 70) { "Хорошо" } else { "Плохо" }
+    
+    Математическая логика:
+    $a = 10
+    $b = 20
+    Максимум: = if ($a > $b) { $a } else { $b }
+    
+    Сложное условие:
+    $age = 25
+    $has_id = 1
+    Доступ: = if ($age >= 18 && $has_id == 1) { "Разрешено" } else { "Запрещено" }
+<</text>>
+
+<<table cls="#header {<green bold}>">>
+    Параметр | Значение
+    Балл | = $score
+    Вердикт | = if ($score >= 50) { "Сдал" } else { "Не сдал" }
+    A > B? | = if (10 > 20) { "Да" } else { "Нет" }
+<</table>>

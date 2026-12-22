@@ -1,0 +1,17 @@
+<<!DOCTYPE Cal v2.0>>
+
+#inbiblions <color>
+#defedor <math_adv>
+
+<<text cls="#color {<cyan bold}>">>
+    МАНИФЕСТ CAL v2.0 + ARIZON LIBS
+    Язык с модульной архитектурой.
+<</text>>
+
+<<table cls="#header {<green bold}>">>
+    Константа | Значение из Lib
+    PI (math) | = PI
+    RED (col) | = RED_VAL
+    Сложение | = 10 + 25
+    Корень | = sqrt(144)
+<</table>>

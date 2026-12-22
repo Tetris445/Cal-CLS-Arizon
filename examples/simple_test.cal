@@ -1,0 +1,21 @@
+#inbiblions <color>
+#defedor <math_adv>
+
+<<text cls="#color {<cyan bold}>">>
+    ТЕСТ ARIZON V12.1
+    
+    Обычная математика:
+    = 10 + 5 * 2
+    
+    Переменные:
+    $x = 100
+    Корень из x: = sqrt($x)
+    
+    Сложная формула:
+    = PI * 5^2
+    
+    Логика:
+    $a = 10
+    $b = 20
+    Максимум: = if ($a > $b) { $a } else { $b }
+<</text>>

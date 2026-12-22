@@ -1,0 +1,26 @@
+*<<ui-kit>>
+*<<animations>>
+
+<<!DOCTYPE Cal>>
+<<page cls="#fill {<#0a0a0a>} #font {<Arial}>">>
+
+    <<header cls="#vector {<cyan glow>} #font {<Impact 36px bold}>">>
+        Тест Библиотек Cal
+    <</header>>
+
+    <<text cls="#vector {<white>} #space {<20px 0}>">>
+        Красные строки сверху — это подключенные библиотеки.
+        Движок C++ должен загрузить их перед рендерингом.
+    <</text>>
+
+    <<box cls="#frame {<solid 1px lime>} #fill {<#111>} #space {<20px}>">>
+        <<subtitle cls="#vector {<lime}> #font {<Verdana 24px}>">>
+            Интерактивный блок
+        <</subtitle>>
+
+        <<btn cls="#fill {<red grad>} #vector {<white bold>} #stroke {<black 1px}>">>
+            Нажми меня
+        <</btn>>
+    <</box>>
+
+<</page>>

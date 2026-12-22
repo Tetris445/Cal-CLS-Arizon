@@ -1,0 +1,15 @@
+*<<ui-kit>>
+
+<<page cls="#mood {<cyberpunk}>">>
+    <<intent name="greeting" emotion="warmth">>
+        Системы онлайн. Добро пожаловать в сеть.
+    <</intent>>
+    
+    <<intent name="alert" emotion="tense">>
+        ВНИМАНИЕ: Обнаружена аномалия в секторе 7.
+    <</intent>>
+    
+    <<intent name="status" emotion="calm">>
+        Все показатели в норме. Ожидание ввода.
+    <</intent>>
+<</page>>

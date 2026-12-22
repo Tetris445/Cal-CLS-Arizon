@@ -1,0 +1,21 @@
+<<!DOCTYPE Cal>>
+<<!VERSION 1.0>>
+
+<<header cls="#vector {<cyan>} #font {<Impact 40px bold>} #glow {<blue 15px 3>}">>
+    CYBERPUNK HEADER
+<</header>>
+                  
+<<text cls="#vector {<white>} #font {<Arial 18px>} #space {<20px}>">>
+    Это текст с отступами и белым цветом.
+<</text>>
+      
+<<box cls="#fill {<#111>} #frame {<solid 2px lime>} #space {<30px}>">>
+    <<subtitle cls="#vector {<lime>} #font {<Verdana 24px>}">>
+        Вложенный блок
+    <</subtitle>>
+    
+    <<btn cls="#fill {<red grad>} #vector {<black>} #stroke {<white 1px>}">>
+        Красивая Кнопка
+    <</btn>>    
+<</box>>
+

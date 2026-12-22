@@ -1,0 +1,15 @@
+#inbiblions <color>
+    #defedor <math_adv>
+
+    <<text cls="#color {<cyan bold}>">>
+        НАУЧНЫЙ ARIZON v5
+        Проверка сложных вычислений.
+    <</text>>
+
+    <<table cls="#header {<green bold}>">>
+        Выражение | Результат
+        Синус PI/2 | = sin(PI/2)
+        2 в степени 10 | = 2^10
+        Сложная формула | = (10 + 5) * 2 ^ 3
+        Логарифм 1000 | = log(1000)
+    <</table>>

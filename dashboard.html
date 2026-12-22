@@ -1,0 +1,27 @@
+<<!DOCTYPE Cal>>
+<<page cls="#fill {<#0a0a0a>} #font {<Arial}>">
+  <<header cls="#vector {<cyan glow>} #font {<Impact 36px}>">>Панель Управления БД<</header>>
+  <<table cls="#frame {<solid 1px #333>} #space {<20px} #fill {<#111}>">
+    <<thead>>
+      <<th cls="#vector {<white bold}> #space {<10px}>">>ID<</th>>
+      <<th cls="#vector {<white bold}> #space {<10px}>">>Имя<</th>>
+      <<th cls="#vector {<white bold}> #space {<10px}>">>Статус (CLS)<</th>>
+    <</thead>>
+    <<tbody>>
+      <<tr>>
+        <<td cls="#vector {<cyan}> #type {<int}>">>1<</td>>
+        <<td cls="#vector {<white}>">>Омегус<</td>>
+        <<td cls="#vector {<lime glow>} #font {<Bold}>">>Admin<</td>>
+      <</tr>>
+      <<tr>>
+        <<td cls="#vector {<cyan}> #type {<int}>">>2<</td>>
+        <<td cls="#vector {<white}>">>Гость<</td>>
+        <<td cls="#vector {<gray}>">>User<</td>>
+      <</tr>>
+    <</tbody>>
+  <</table>>
+  <<form action="add_user" cls="#space {<30px}>">
+    <<input name="name" placeholder="Новое имя" cls="#frame {<solid 1px lime>} #fill {<#222}>" />
+    <<btn cls="#fill {<lime grad>} #vector {<black bold}>">>Добавить<</btn>>
+  <</form>>
+<</page>>

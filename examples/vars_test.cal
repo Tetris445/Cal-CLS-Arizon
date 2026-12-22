@@ -1,0 +1,30 @@
+#inbiblions <color>
+#defedor <math_adv>
+
+<<text cls="#color {<cyan bold}>">>
+    ТЕСТ ПЕРЕМЕННЫХ ARIZON V9
+    
+    Создаем переменные:
+    $radius = 10
+    $height = 20
+    
+    Используем их в формулах:
+    Площадь круга (r=$radius): = PI * $radius^2
+    Объем цилиндра (r=$radius, h=$height): = PI * $radius^2 * $height
+    
+    Математика с переменными:
+    $a = 5
+    $b = 3
+    Сумма a+b: = $a + $b
+    Произведение a*b: = $a * $b
+    Степень a^b: = $a ^ $b
+<</text>>
+
+<<table cls="#header {<green bold}>">>
+    Переменная | Значение
+    Радиус | = $radius
+    Высота | = $height
+    A | = $a
+    B | = $b
+    Результат сложения | = $a + $b
+<</table>>
